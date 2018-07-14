@@ -52,6 +52,7 @@ $ ./bin/nemo --help
     --inspect                    activate devtools in chrome
     --no-timeouts                remove timeouts in debug/inspect use case
     -h, --help                   output usage information
+```
 
 ## Configuration
 
