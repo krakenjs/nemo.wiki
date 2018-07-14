@@ -21,13 +21,15 @@ $ ./node_modules/.bin/nemo -X test/functional
 
 ```
 
-Get the chromedriver if necessary, then run nemo!
+3. Get the chromedriver if necessary, then run nemo!
 
 ```bash
 $ npm run nemo
 ```
 
 ## CLI arguments
+
+To view all CLI arguments, use `nemo --help`
 
 ```sh
 $ ./bin/nemo --help
@@ -50,3 +52,47 @@ $ ./bin/nemo --help
     --inspect                    activate devtools in chrome
     --no-timeouts                remove timeouts in debug/inspect use case
     -h, --help                   output usage information
+
+## Configuration
+
+Nemo's configuration is read by [confit](https://www.npmjs.com/package/confit). Confit allows you to add comments to your JSON files. It uses [shortstop](https://www.npmjs.com/package/shortstop), which allows you to configure special processing within your JSON.
+
+```js
+{
+    "plugins": {
+        "view": {
+            "module": "nemo-view"
+        }
+    },
+    "output": {
+//                  using "path" shortstop handler
+//                  resolves to nemo base directory
+        "reports": "path:report"
+    },
+    "profiles": {
+        "base": {
+            "driver": {
+                "browser": "chrome"
+            },
+            "data": {
+                "baseUrl": "http://localhost:8000"
+            },
+            "tests": "path:./tests/*",
+            "mocha": {
+                "timeout": 180000,
+                "reporter": "mochawesome",
+                "reporterOptions": {
+                    "quiet": true
+                }
+            }
+        },
+        "chrome": {
+            "parallel": "data",
+            "data": "require:./config/scenarios",
+            "driver": {
+                "browser": "chrome"
+            }
+        }
+    }
+}
+```
