@@ -42,6 +42,36 @@ $ ./bin/nemo -B test
 └────────────────────────────────────────────────────────────────┴──────┴──────┴───────┘
 ```
 
+## Suite structure
+
+TODO: screen capture of file structure
+
+### tests
+
+Tests are defined in the mochajs `describe` syntax:
+
+```js
+describe('@firstTest@', function () {
+  it('should load a website', async function () {
+    let nemo = this.nemo;
+    await nemo.driver.get(this.nemo.data.baseUrl);
+    await nemo.view._waitVisible('#searchForm');
+    await nemo.view._find('#searchInput').sendKeys('Nemo.js Selenium');
+    await nemo.view._find('#searchButton').click();
+  });
+});
+```
+
+The `nemo` instance is injected to the mocha context for `it`, `before`, `after`, `beforeEach`, `afterEach`.
+
+The main points of interaction will be with:
+
+- `nemo.driver`: an instance of the [`selenium-webdriver` Driver](https://seleniumhq.github.io/selenium/docs/api/javascript/module/selenium-webdriver/index_exports_WebDriver.html)
+- `nemo.view`: nemo's built-in webdriver abstractions, which ease the finding of elements and simplifies the most common interactions with [WebElements](https://seleniumhq.github.io/selenium/docs/api/javascript/module/selenium-webdriver/index_exports_WebElement.html)
+
+### config directory
+
+
 ## CLI arguments
 
 To view all CLI arguments, use `nemo --help`
