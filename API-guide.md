@@ -26,18 +26,16 @@ This is the set of convenience methods provided by the [`nemo-view`](https://www
 
 |Method|Arguments|Returns|Description|
 |---|---|---|---|
-|{locator}||||
-|{locator}By<br/>{locator}.by||||
-|{locator}Present<br/>{locator}.present||||
-|{locator}Wait<br/>{locator}.wait||||
-|{locator}WaitVisible<br/>{locator}.waitVisible||||
-|{locator}Visible<br/>{locator}.visible||||
-|{locator}OptionText<br/>{locator}.optionText||||
-|{locator}OptionValue<br/>{locator}.optionValue||||
-|{locator}TextEquals<br/>{locator}.textEquals||||
-|{locator}AttrEquals<br/>{locator}.attrEquals||||
-
-
+|`{locator}`||||
+|`{locator}By`<br/>`{locator}.by`||||
+|`{locator}Present`<br/>`{locator}.present`||||
+|`{locator}Wait`<br/>`{locator}.wait`||||
+|`{locator}WaitVisible`<br/>`{locator}.waitVisible`||||
+|`{locator}Visible`<br/>`{locator}.visible`||||
+|`{locator}OptionText`<br/>`{locator}.optionText`||||
+|`{locator}OptionValue`<br/>`{locator}.optionValue`||||
+|`{locator}TextEquals`<br/>`{locator}.textEquals`||||
+|`{locator}AttrEquals`<br/>`{locator}.attrEquals`||||
 
 
 Any method returning a `WebElement` is returning an instance of [`selenium-webdriver.WebElement`](https://seleniumhq.github.io/selenium/docs/api/javascript/module/selenium-webdriver/index_exports_WebElement.html)
