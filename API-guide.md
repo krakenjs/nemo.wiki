@@ -26,15 +26,16 @@ This is the set of convenience methods provided by the [`nemo-view`](https://www
 
 |Method|Arguments|Returns|Description|
 |---|---|---|---|
-|*||||
-|*By or *.by||||
-|*Present or *.present||||
-|*Wait or *.wait||||
-|*WaitVisible or *.waitVisible||||
-|*Visible or *.visible||||
-|*OptionText or *.optionText||||
-|*OptionValue or *.optionValue||||
-|*TextEquals or *.textEquals||||
-|*AttrEquals or *.attrEquals||||
+|_locator_||||
+|_locator_By or _locator_.by||||
+|_locator_Present or _locator_.present||||
+|_locator_Wait or _locator_.wait||||
+|_locator_WaitVisible or _locator_.waitVisible||||
+|_locator_Visible or _locator_.visible||||
+|_locator_OptionText or _locator_.optionText||||
+|_locator_OptionValue or _locator_.optionValue||||
+|_locator_TextEquals or _locator_.textEquals||||
+|_locator_AttrEquals or _locator_.attrEquals||||
+
 
 Any method returning a `WebElement` is returning an instance of [`selenium-webdriver.WebElement`](https://seleniumhq.github.io/selenium/docs/api/javascript/module/selenium-webdriver/index_exports_WebElement.html)
