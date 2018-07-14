@@ -67,7 +67,9 @@ The `nemo` instance is injected to the mocha context for `it`, `before`, `after`
 The main points of interaction will be with:
 
 - `nemo.driver`: an instance of the [`selenium-webdriver` Driver](https://seleniumhq.github.io/selenium/docs/api/javascript/module/selenium-webdriver/index_exports_WebDriver.html)
-- `nemo.view`: nemo's built-in webdriver abstractions, which ease the finding of elements and simplifies the most common interactions with [WebElements](https://seleniumhq.github.io/selenium/docs/api/javascript/module/selenium-webdriver/index_exports_WebElement.html)
+- `nemo.view`: nemo's built-in webdriver abstraction:
+  - eases the finding of elements and simplifies the most common interactions with [WebElements](https://seleniumhq.github.io/selenium/docs/api/javascript/module/selenium-webdriver/index_exports_WebElement.html)
+  - provides facility for grouping locators and building convenience methods around them
 
 ### config directory
 
