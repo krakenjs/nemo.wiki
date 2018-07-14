@@ -165,10 +165,10 @@ Here are all the available profile configuration attributes
 
 |Name|Type|Default|Description|
 |---|---|---|---|
-|`output`||||
-|`    reports`||||
-|`    listeners`||||
-|`    storage`||||
+|output||||
+|output.reports||||
+|output.listeners||||
+|output.storage||||
 |base||||
 |base.driver||||
 |base.tests||||
