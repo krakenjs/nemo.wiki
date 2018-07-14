@@ -73,33 +73,9 @@ The main points of interaction will be with:
 
 ### config directory
 
+The main configuration will be in `<suite base directory>/config/config.json`
 
-## CLI arguments
-
-To view all CLI arguments, use `nemo --help`
-
-```sh
-$ ./bin/nemo --help
-
-  Usage: _nemo [options]
-
-  Options:
-
-    -V, --version                output the version number
-    -B, --base-directory <path>  parent directory for config/ and spec/ (or other test file) directories. relative to cwd
-    -P, --profile [profile]      which profile(s) to run, out of the configuration
-    -G, --grep <pattern>         only run tests matching <pattern>
-    -F, --file                   run parallel by file
-    -D, --data                   run parallel by data
-    -S, --server                 run the nemo web server
-    -L, --logging                info level logging (errors log by default)
-    -X, --scaffold <path>        inject an example nemo suite under <path>
-    -U, --allow-unknown-args     allow command line arguments not specified by Nemo
-    --debug-brk                  enable node's debugger breaking on the first line
-    --inspect                    activate devtools in chrome
-    --no-timeouts                remove timeouts in debug/inspect use case
-    -h, --help                   output usage information
-```
+Environment-specific override files may be added to the same directory, if desired. Please read more about configuration below.
 
 ## Configuration
 
@@ -219,8 +195,33 @@ The output section is where you configure:
 |listeners||||
 |storage||||
 
+## CLI arguments
+
+To view all CLI arguments, use `nemo --help`
+
+```sh
+$ ./bin/nemo --help
+
+  Usage: _nemo [options]
+
+  Options:
+
+    -V, --version                output the version number
+    -B, --base-directory <path>  parent directory for config/ and spec/ (or other test file) directories. relative to cwd
+    -P, --profile [profile]      which profile(s) to run, out of the configuration
+    -G, --grep <pattern>         only run tests matching <pattern>
+    -F, --file                   run parallel by file
+    -D, --data                   run parallel by data
+    -S, --server                 run the nemo web server
+    -L, --logging                info level logging (errors log by default)
+    -X, --scaffold <path>        inject an example nemo suite under <path>
+    -U, --allow-unknown-args     allow command line arguments not specified by Nemo
+    --debug-brk                  enable node's debugger breaking on the first line
+    --inspect                    activate devtools in chrome
+    --no-timeouts                remove timeouts in debug/inspect use case
+    -h, --help                   output usage information
+```
+
 ### Plugins
 
 Plugins help you add custom functionality to your nemo tests. Nemo comes by default with [nemo-view](). You can read further about plugins here (TBD: link to a plugins page).
-
-```
