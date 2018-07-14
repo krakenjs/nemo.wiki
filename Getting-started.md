@@ -24,7 +24,7 @@ $ ./node_modules/.bin/nemo -X test
 3. Get the chromedriver if necessary, then run nemo!
 
 ```bash
-$ ./bin/nemo -B simps
+$ ./bin/nemo -B test
 
   @firstTest@
     ✓ should load a website (1926ms)
