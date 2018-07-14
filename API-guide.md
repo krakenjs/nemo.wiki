@@ -27,15 +27,16 @@ This is the set of convenience methods provided by the [`nemo-view`](https://www
 |Method|Arguments|Returns|Description|
 |---|---|---|---|
 |{locator}||||
-|{locator}By or <br/>{locator}.by||||
-|{locator}Present or <br/>{locator}.present||||
-|{locator}Wait or <br/>{locator}.wait||||
-|{locator}WaitVisible or <br/>{locator}.waitVisible||||
-|{locator}Visible or <br/>{locator}.visible||||
-|{locator}OptionText or <br/>{locator}.optionText||||
-|{locator}OptionValue or <br/>{locator}.optionValue||||
-|{locator}TextEquals or <br/>{locator}.textEquals||||
-|{locator}AttrEquals or <br/>{locator}.attrEquals||||
+|{locator}By<br/>{locator}.by||||
+|{locator}Present<br/>{locator}.present||||
+|{locator}Wait<br/>{locator}.wait||||
+|{locator}WaitVisible<br/>{locator}.waitVisible||||
+|{locator}Visible<br/>{locator}.visible||||
+|{locator}OptionText<br/>{locator}.optionText||||
+|{locator}OptionValue<br/>{locator}.optionValue||||
+|{locator}TextEquals<br/>{locator}.textEquals||||
+|{locator}AttrEquals<br/>{locator}.attrEquals||||
+
 
 
 
