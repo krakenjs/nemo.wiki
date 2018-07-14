@@ -87,11 +87,9 @@ Nemo's configuration is read by [confit](https://www.npmjs.com/package/confit). 
                 }
             }
         },
-        "chrome": {
-            "parallel": "data",
-            "data": "require:./config/scenarios",
+        "firefox": {
             "driver": {
-                "browser": "chrome"
+                "browser": "firefox"
             }
         }
     }
