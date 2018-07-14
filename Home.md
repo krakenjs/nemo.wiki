@@ -4,6 +4,6 @@ Pages will be authored here but please [view documentation here](http://nemo.js.
 
 ## [Getting started](Getting-started)
 
-## API Guide
+## [API guide](API-guide)
 
-## FAQ
+## [FAQ](FAQ)
