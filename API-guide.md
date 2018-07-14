@@ -26,16 +26,17 @@ This is the set of convenience methods provided by the [`nemo-view`](https://www
 
 |Method|Arguments|Returns|Description|
 |---|---|---|---|
-|_locator_||||
-|_locator_By or _locator_.by||||
-|_locator_Present or _locator_.present||||
-|_locator_Wait or _locator_.wait||||
-|_locator_WaitVisible or _locator_.waitVisible||||
-|_locator_Visible or _locator_.visible||||
-|_locator_OptionText or _locator_.optionText||||
-|_locator_OptionValue or _locator_.optionValue||||
-|_locator_TextEquals or _locator_.textEquals||||
-|_locator_AttrEquals or _locator_.attrEquals||||
+|{locator}||||
+|{locator}By or <br/>{locator}.by||||
+|{locator}Present or <br/>{locator}.present||||
+|{locator}Wait or <br/>{locator}.wait||||
+|{locator}WaitVisible or <br/>{locator}.waitVisible||||
+|{locator}Visible or <br/>{locator}.visible||||
+|{locator}OptionText or <br/>{locator}.optionText||||
+|{locator}OptionValue or <br/>{locator}.optionValue||||
+|{locator}TextEquals or <br/>{locator}.textEquals||||
+|{locator}AttrEquals or <br/>{locator}.attrEquals||||
+
 
 
 Any method returning a `WebElement` is returning an instance of [`selenium-webdriver.WebElement`](https://seleniumhq.github.io/selenium/docs/api/javascript/module/selenium-webdriver/index_exports_WebElement.html)
