@@ -7,12 +7,12 @@ npm install --save-dev nemo
 2. Use the scaffold feature to add a basic nemo test suite
 
 ```bash
-$ ./node_modules/.bin/nemo -X test/functional
+$ ./node_modules/.bin/nemo -X test
 
   DONE!
 
   Next steps:
-  1. Add a script to package.json. E.g. "nemo": "nemo -B test/functional -P pay,search,form"
+  1. Add a script to package.json. E.g. "nemo": "nemo -B test"
   2. Make sure you have latest chrome/chromedriver installed (https://sites.google.com/a/chromium.org/chromedriver/getting-started)
      - The binary should be in your PATH
   3. Run nemo! "npm run nemo"
@@ -24,7 +24,22 @@ $ ./node_modules/.bin/nemo -X test/functional
 3. Get the chromedriver if necessary, then run nemo!
 
 ```bash
-$ npm run nemo
+$ ./bin/nemo -B simps
+
+  @firstTest@
+    ✓ should load a website (1926ms)
+
+  1 passing (3s)
+
+┌────────────────────────────────────────────────────────────────┬──────┬──────┬───────┐
+│ tags                                                           │ pass │ fail │ total │
+├────────────────────────────────────────────────────────────────┼──────┼──────┼───────┤
+│ profile: base                                                  │ 1    │ 0    │ 1     │
+│ reportFile: /07-14-2018/11-11-34/profile!base/nemo-report.html │      │      │       │
+│                                                                │      │      │       │
+├────────────────────────────────────────────────────────────────┼──────┼──────┼───────┤
+│ TOTALS                                                         │ 1    │ 0    │ 1     │
+└────────────────────────────────────────────────────────────────┴──────┴──────┴───────┘
 ```
 
 ## CLI arguments
