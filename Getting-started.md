@@ -108,7 +108,7 @@ Simple example:
         }
     }
 }
-
+```
 
 ### Profiles
 
