@@ -165,21 +165,30 @@ Here are all the available profile configuration attributes
 
 |Name|Type|Default|Description|
 |---|---|---|---|
-|output||||
-|output.reports||||
-|output.listeners||||
-|output.storage||||
-|base||||
-|base.driver||||
-|base.tests||||
-|base.mocha||||
-|base.parallel||||
-|base.driverPerTest||||
-|base.data||||
-|base.env||||
-|base.maxConcurrent||||
+|driver||||
+|tests||||
+|mocha||||
+|parallel||||
+|driverPerTest||||
+|data||||
+|env||||
+|maxConcurrent||||
+
+### Output
+
+The output section is where you configure:
+- placement of reports
+- custom event listeners
+- an InfluxDB server
+
+|Name|Type|Default|Description|
+|---|---|---|---|
+|reports||||
+|listeners||||
+|storage||||
 
 ### Plugins
 
+Plugins help you add custom functionality to your nemo tests. Nemo comes by default with [nemo-view](). You can read further about plugins here (TBD: link to a plugins page).
 
 ```
