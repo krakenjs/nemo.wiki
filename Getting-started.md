@@ -73,6 +73,8 @@ $ ./bin/nemo --help
 
 Nemo's configuration is read by [confit](https://www.npmjs.com/package/confit). Confit allows you to add comments to your JSON files. It uses [shortstop](https://www.npmjs.com/package/shortstop), which allows you to configure special processing within your JSON.
 
+Simple example:
+
 ```js
 {
     "plugins": {
@@ -87,11 +89,8 @@ Nemo's configuration is read by [confit](https://www.npmjs.com/package/confit). 
     },
     "profiles": {
         "base": {
-            "driver": {
-                "browser": "chrome"
-            },
             "data": {
-                "baseUrl": "http://localhost:8000"
+                "baseUrl": "https://www.google.com"
             },
             "tests": "path:./tests/*",
             "mocha": {
@@ -109,4 +108,78 @@ Nemo's configuration is read by [confit](https://www.npmjs.com/package/confit). 
         }
     }
 }
+
+
+### Profiles
+
+A "profile" configuration  has all information necessary to run `nemo` for a particular environment or scenario.
+
+`profiles.base` in `config.json` is required, and is the default and parent configuration. All other profiles will inherit from and merge with the base profile.
+
+For example, with the `profiles` configuration from above:
+
+```js
+    "profiles": {
+        "base": {
+            "data": {
+                "baseUrl": "https://www.google.com"
+            },
+            "tests": "path:./tests/*",
+            "mocha": {
+                "timeout": 180000,
+                "reporter": "mochawesome",
+                "reporterOptions": {
+                    "quiet": true
+                }
+            }
+        },
+        "firefox": {
+            "driver": {
+                "browser": "firefox"
+            }
+        }
+    }
+```
+
+Running the firefox profile will merge the `base` profile object with `firefox` profile object. In this case the only difference is using "firefox" instead of "chrome" as the browser. But you could likewise override any other base profile setting with the `firefox` profile object.
+
+You would run with the `base` profile this way:
+
+```bash
+$ nemo -B test
+```
+
+And with the `firefox` profile this way:
+
+```bash
+$ nemo -B test -P firefox
+```
+
+You can also choose to run the two in parallel this way:
+
+```bash
+$ nemo -B test -P base,firefox
+```
+
+Here are all the available profile configuration attributes
+
+|Name|Type|Default|Description|
+|---|---|---|---|
+|output||||
+|output.reports||||
+|output.listeners||||
+|output.storage||||
+|base||||
+|base.driver||||
+|base.tests||||
+|base.mocha||||
+|base.parallel||||
+|base.driverPerTest||||
+|base.data||||
+|base.env||||
+|base.maxConcurrent||||
+
+### Plugins
+
+
 ```
