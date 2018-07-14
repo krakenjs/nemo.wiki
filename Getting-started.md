@@ -70,6 +70,8 @@ The main points of interaction will be with:
 - `nemo.view`: nemo's built-in webdriver abstraction:
   - eases the finding of elements and simplifies the most common interactions with [WebElements](https://seleniumhq.github.io/selenium/docs/api/javascript/module/selenium-webdriver/index_exports_WebElement.html)
   - provides facility for grouping locators and building convenience methods around them
+- `nemo.data`: This is data you provide via your configuration to be used in your tests
+  - you can data-drive your tests and define parallel behavior with `nemo.data` as well
 
 ### config directory
 
