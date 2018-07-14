@@ -78,33 +78,24 @@ describe('PayFriend payment methods', function () {
     await login.form.waitVisible(3000);
   });
 
-  it('try adding a credit card', async function () {
+  it('adds a credit card', async function () {
     let nemo = this.nemo;
     let {card} = nemo.view;
     await card.form.waitVisible(5000);
-    await card.ccn().sendKeys(nemo.data.ccn);
+    await card.ccn().sendKeys('4141545465654343');
 
     // do we have the CC type dropdown?
     if (await card.cctype.present()) {
       await card.cctype.optionValue('Misa');
     }
     await card.button().click();
-    await nemo.view._waitVisible(nemo.data.result, 5000);
-  });
-
-  it('should try adding a bank account', async function () {
-    let nemo = this.nemo;
-    let {nav, bank} = nemo.view;
-    await nav.bankLink().click();
-    await bank.form.waitVisible(3000);
-    await bank.ban().sendKeys(nemo.data.bn);
-    await bank.brn().sendKeys('343434');
-    await bank.button().click();
-    await nemo.view._waitVisible(nemo.data.result);
+    await nemo.view._waitVisible('.result.good', 5000);
   });
 });
 ```
-Each including a set of helper methods for each locator as documented below. And usable as follows:
+
+Here are the generated helper methods per locator:
+
 |Method|Arguments|Returns|Description|
 |---|---|---|---|
 |`{locator}`||||
