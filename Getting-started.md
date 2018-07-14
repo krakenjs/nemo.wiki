@@ -1,10 +1,10 @@
 1. Install nemo
 
 ```sh
-npm install --save-dev nemo@^4
+npm install --save-dev nemo
 ```
 
-2. Use the scaffold feature
+2. Use the scaffold feature to add a basic nemo test suite
 
 ```bash
 $ ./node_modules/.bin/nemo -X test/functional
