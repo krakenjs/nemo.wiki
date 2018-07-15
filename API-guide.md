@@ -8,10 +8,21 @@ Thus, you can consult the `selenium-webdriver` API docs for complete details.
 
 This is the set of convenience methods provided by the [`nemo-view`](https://www.npmjs.com/package/nemo-view) plugin, included with nemo.
 
+### Types
+
+Reference for the argument/return types
+
+|Type|Description|
+|---|---|
+|`locatorDefinition`|[Full details](https://github.com/paypal/nemo-view#locatordefinition)|
+|`locatorObject`|[Full details](https://github.com/paypal/nemo-view#_firstvisiblelocatorobject-timeout)|
+|`WebElement`|an instance of [`selenium-webdriver.WebElement`](https://seleniumhq.github.io/selenium/docs/api/javascript/module/selenium-webdriver/index_exports_WebElement.html)|
+|`parentWebElement`|an instance of [`selenium-webdriver.WebElement`](https://seleniumhq.github.io/selenium/docs/api/javascript/module/selenium-webdriver/index_exports_WebElement.html)|
+
 ### Generic methods:
 
 |Method|Resolves|Notes|
-|---|---|---|---|
+|---|---|---|
 |`_find(locatorDefinition[, parentWebElement])`|`WebElement`or rejected||
 |`_finds(locatorDefinition[, parentWebElement])`|[`WebElement`] or rejected||
 |`_present(locatorDefinition[, parentWebElement])`|`true` or `false`||
@@ -108,6 +119,3 @@ Here are the generated helper methods per locator:
 |`{locator}OptionValue`<br/>`{locator}.optionValue`|`value {String}`: the value of the option you wish to select|rejected if unable to perform||
 |`{locator}TextEquals`<br/>`{locator}.textEquals`|`text {String}`: expected value of element text|`true` or rejected||
 |`{locator}AttrEquals`<br/>`{locator}.attrEquals`|`attribute {String}`: name of attribute<br/>`value {String}`: the expected value of the attribute|`true` or rejected||
-
-
-Any method returning a `WebElement` is returning an instance of [`selenium-webdriver.WebElement`](https://seleniumhq.github.io/selenium/docs/api/javascript/module/selenium-webdriver/index_exports_WebElement.html)
