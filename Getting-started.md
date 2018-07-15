@@ -90,7 +90,7 @@ Below is a mochawesome report:
 
 
 Below is a mochawesome report with screen capture image:
-![](https://raw.githubusercontent.com/krakenjs/nemo/static/images/mochawesome.png)
+![](https://raw.githubusercontent.com/krakenjs/nemo/static/images/mochawesome-snap.png)
 
 You can take a screen capture any time with `nemo.snap()` and it will be automatically added to the report.
 
