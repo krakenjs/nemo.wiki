@@ -11,7 +11,7 @@ This is the set of convenience methods provided by the [`nemo-view`](https://www
 ### Generic methods:
 
 |Method|Resolves|Notes|
-|---|---|---|
+|---|---|---|---|
 |`_find(locatorDefinition[, parentWebElement])`|`WebElement`or rejected||
 |`_finds(locatorDefinition[, parentWebElement])`|[`WebElement`] or rejected||
 |`_present(locatorDefinition[, parentWebElement])`|`true` or `false`||
