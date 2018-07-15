@@ -205,11 +205,11 @@ The output section is where you configure:
 - custom event listeners
 - an InfluxDB server
 
-|Name|Type|Default|Description|
-|---|---|---|---|
-|reports||||
-|listeners||||
-|storage||||
+|Name|Type|Required|Default|Description|
+|---|---|---|---|---|
+|reports|`String`|yes|none|`path:reports` will put reports into a "reports" directory under your suite base directory|
+|listeners|`String`|no|none|`require:./config/listeners` will require a module names `listeners.js` under the suite config directory. Export individual listeners from `listeners.js`|
+|storage|`Object`|no|none|provide InfluxDB server/database/credentials to have test results pushed to that database|
 
 ## CLI arguments
 
