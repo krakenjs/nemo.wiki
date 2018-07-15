@@ -81,7 +81,19 @@ Environment-specific override files may be added to the same directory, if desir
 
 ### reports
 
-The example suite generated from `nemo -X` uses the [mochawesome reporter]() by default. Nemo generates reports into folders based on `<date>/<time>/<tag-based-directory>/nemo-report.html`. This allows you to easily drill into reports over time, and see what run configuration generated them (critical for making sense of parallel runs).
+The example suite generated from `nemo -X` uses the [mochawesome reporter](https://www.npmjs.com/package/mochawesome) by default. Nemo generates reports into folders based on `<date>/<time>/<tag-based-directory>/nemo-report.html`. This allows you to easily drill into reports over time, and see what run configuration generated them (critical for making sense of parallel runs).
+
+![](https://raw.githubusercontent.com/krakenjs/nemo/static/images/report-output.png)
+
+Below is a mochawesome report:
+![](https://raw.githubusercontent.com/krakenjs/nemo/static/images/mochawesome.png)
+
+
+Below is a mochawesome report with screen capture image:
+![](https://raw.githubusercontent.com/krakenjs/nemo/static/images/mochawesome.png)
+
+You can take a screen capture any time with `nemo.snap()` and it will be automatically added to the report.
+
 ## Configuration
 
 Nemo's configuration is read by [confit](https://www.npmjs.com/package/confit). Confit allows you to add comments to your JSON files. It uses [shortstop](https://www.npmjs.com/package/shortstop), which allows you to configure special processing within your JSON.
