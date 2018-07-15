@@ -79,6 +79,9 @@ The main configuration will be in `<suite base directory>/config/config.json`
 
 Environment-specific override files may be added to the same directory, if desired. Please read more about configuration below.
 
+### reports
+
+The example suite generated from `nemo -X` uses the [mochawesome reporter]() by default. Nemo generates reports into folders based on `<date>/<time>/<tag-based-directory>/nemo-report.html`. This allows you to easily drill into reports over time, and see what run configuration generated them (critical for making sense of parallel runs).
 ## Configuration
 
 Nemo's configuration is read by [confit](https://www.npmjs.com/package/confit). Confit allows you to add comments to your JSON files. It uses [shortstop](https://www.npmjs.com/package/shortstop), which allows you to configure special processing within your JSON.
