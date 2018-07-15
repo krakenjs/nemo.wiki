@@ -190,8 +190,8 @@ Here are all the available profile configuration attributes
 
 |Name|Type|Required|Default|Description|
 |---|---|---|---|---|
-|driver|`Object|String`|yes|none|Configure browser/server capabilities|
-|tests|`Glob`|yes|none||
+|driver|`Object` or `String`|yes|none|Configure browser/server capabilities|
+|tests|`Glob`|yes|none|`Glob` to select desired test file(s)|
 |mocha|`Object`|yes|none|mocha options|
 |parallel|`String`|no|none|can specify `file` or `data`|
 |driverPerTest|`Boolean`|no|`false`|by default a `driver` is created per-suite|
