@@ -188,16 +188,15 @@ $ nemo -B test -P base,firefox
 
 Here are all the available profile configuration attributes
 
-|Name|Type|Default|Description|
-|---|---|---|---|
-|driver||||
-|tests||||
-|mocha||||
-|parallel||||
-|driverPerTest||||
-|data||||
-|env||||
-|maxConcurrent||||
+|Name|Type|Required|Default|Description|
+|---|---|---|---|---|
+|driver|`Object|String`|yes|none|Configure browser/server capabilities|
+|tests|`Glob`|yes|none||
+|mocha|`Object`|yes|none|mocha options|
+|parallel|`String`|no|none|can specify `file` or `data`|
+|driverPerTest|`Boolean`|no|`false`|by default a `driver` is created per-suite|
+|data|`Object`|no|none|pass in a data object for use as `nemo.data`. Can also be used to data-drive tests in parallel|
+|maxConcurrent|`Number`|no|none|limit the number of parallel instances nemo will launch|
 
 ### Output
 
