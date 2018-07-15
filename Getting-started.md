@@ -190,10 +190,10 @@ Here are all the available profile configuration attributes
 
 |Name|Type|Required|Default|Description|
 |---|---|---|---|---|
-|driver|`Object` or `String`|yes|none|Configure browser/server capabilities|
+|driver|`Object`|yes|none|Configure browser/server capabilities. [Full details](https://github.com/paypal/nemo-core#driver)|
 |tests|`Glob`|yes|none|`Glob` to select desired test file(s)|
-|mocha|`Object`|yes|none|mocha options|
-|parallel|`String`|no|none|can specify `file` or `data`|
+|mocha|`Object`|yes|none|mocha options. [Full details](https://github.com/krakenjs/nemo#mocha-options)|
+|parallel|`String`|no|none|can specify `file` or `data`. [More details on parallel functionality](https://github.com/krakenjs/nemo#parallel-functionality)|
 |driverPerTest|`Boolean`|no|`false`|by default a `driver` is created per-suite|
 |data|`Object`|no|none|pass in a data object for use as `nemo.data`. Can also be used to data-drive tests in parallel|
 |maxConcurrent|`Number`|no|none|limit the number of parallel instances nemo will launch|
@@ -208,8 +208,8 @@ The output section is where you configure:
 |Name|Type|Required|Default|Description|
 |---|---|---|---|---|
 |reports|`String`|yes|none|`path:reports` will put reports into a "reports" directory under your suite base directory|
-|listeners|`String`|no|none|`require:./config/listeners` will require a module names `listeners.js` under the suite config directory. Export individual listeners from `listeners.js`|
-|storage|`Object`|no|none|provide InfluxDB server/database/credentials to have test results pushed to that database|
+|listeners|`String`|no|none|`require:./config/listeners` will require a module names `listeners.js` under the suite config directory. Export individual listeners from `listeners.js`. [Full details](https://github.com/krakenjs/nemo#outputlisteners-optional)|
+|storage|`Object`|no|none|provide InfluxDB server/database/credentials to have test results pushed to that database. [Full details](https://github.com/krakenjs/nemo#outputstorage-optional)|
 
 ## CLI arguments
 
@@ -240,4 +240,4 @@ $ ./bin/nemo --help
 
 ### Plugins
 
-Plugins help you add custom functionality to your nemo tests. Nemo comes by default with [nemo-view](). You can read further about plugins here (TBD: link to a plugins page).
+Plugins help you add custom functionality to your nemo tests. Nemo comes by default with [nemo-view](). [You can read further about plugins here](https://github.com/paypal/nemo-core#nemo-core-and-plugins-in-60-seconds).
