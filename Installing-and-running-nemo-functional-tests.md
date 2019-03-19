@@ -1,5 +1,3 @@
-# Installing and running nemo functional tests
-
 ## Pre-requisites
 
 1. You are using a Mac, and already have node 8+/npm 6+ set up
