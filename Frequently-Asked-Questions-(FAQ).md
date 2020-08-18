@@ -1,3 +1,9 @@
+## Where are the core Selenium WebDriver API docs?
+
+https://www.selenium.dev/selenium/docs/api/javascript/module/selenium-webdriver/
+
+Nemo wraps this API, and you should reference it in order to fully control your web browser sessions. Nemo itself only has a few convenience methods. The Selenium WebDriver API has the rest!
+
 ## How do I add Chrome command line arguments?
 
 You can construct your driver configuration in this manner (note the `args` array):
